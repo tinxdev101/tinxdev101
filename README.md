@@ -67,9 +67,6 @@ I'm **Tin** — a **Computer Science** student & multi-disciplinary **Full-Stack
 | :--- | :--- | :--- |
 | [**VH Digital Store**](https://vhdigital.store/) | **Founder & Lead Developer** — Cambodia's 24/7 automated digital accounts, **SMM Panel & Virtual SIM OTP** platform | `Full-Stack Web` · `Python` · `APIs` · `ABA KHQR Automation` |
 | [**Hong Tin Donate**](https://hongtindonate.com/) | **Creator & Developer** — Automated livestream tip & donation platform for Cambodian streamers with instant alerts | `Bakong / ABA KHQR` · `Webhooks` · `OBS Real-time Overlays` |
-| [**TikTok-Downloader-Bot**](https://github.com/tinbigdoqx/TikTok-Downloader-Bot) | Open-source Telegram bot to download TikTok videos without watermarks | `Python` · `Telegram Bot API` · `Media Automation` |
-| [**VH-TikTok-Downloader**](https://github.com/tinbigdoqx/VH-TikTok-Downloader) | Customized Telegram video downloader integration for automated media delivery | `Python` · `Telegram Bot` · `Async Processing` |
-
 ---
 
 ### 🛠️ Tech Stack, AI & Skills Arsenal
