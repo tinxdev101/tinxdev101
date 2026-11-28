@@ -22,30 +22,6 @@
 
 I'm **Tin** — a **Computer Science** student & multi-disciplinary **Full-Stack Developer, AI-Native Engineer, Automation Builder, and FiveM Developer** based in Cambodia. I combine strong CS fundamentals with modern **AI tools & IDEs** (`ChatGPT`, `Gemini`, `Claude`, `Cursor`, `Copilot`, `Antigravity`) to architect and ship complete real-world products at speed.
 
-```python
-class TinDeveloper:
-    def __init__(self):
-        self.name = "Tin (@tinbigdoqx)"
-        self.education = "Computer Science"
-        self.location = "Cambodia"
-        self.ventures = ["VH Digital Store", "Hong Tin Donate"]
-        self.ai_workflow = [
-            "ChatGPT / OpenAI API",
-            "Google Gemini & Cloud AI",
-            "Claude (Anthropic)",
-            "AI IDEs (Cursor, Windsurf, Copilot, VS Code)",
-            "AI Agents, Prompt Engineering & n8n",
-        ]
-        self.focus = [
-            "Full-Stack Web & SaaS Platforms",
-            "AI-Powered Bots & Workflow Automation",
-            "Payment Gateways & KHQR Webhooks",
-            "FiveM Server Engineering (Lua / QBCore / ESX)",
-            "Social Growth & Creator Monetization (FB / YT / TikTok)",
-        ]
-        self.status = "Open for Full-Time Engineering Roles & Freelance Projects"
-```
-
 ---
 
 ### ⚡ What I Build & Services
